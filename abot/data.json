@@ -302,5 +302,136 @@
             "Untuk brainstorming dan diskusi kode, ChatGPT atau Claude juga sangat membantu.",
             "Rekomendasinya tergantung kebutuhan: autocomplete cepat, refactor besar, atau bantuan memahami kode."
         ]
-    }
+    },
+    {
+    "input": "pagi",
+    "response": [
+      "Pagi! Jangan lupa sarapan sebelum mulai aktivitas.",
+      "Selamat pagi! Tetap semangat ya jalanin hari ini."
+    ]
+  },
+  {
+    "input": "siang",
+    "response": [
+      "Selamat siang! Udah makan siang belum?",
+      "Siang! Panas-panas gini enaknya minum yang dingin."
+    ]
+  },
+  {
+    "input": "sore",
+    "response": [
+      "Selamat sore! Waktunya istirahat sejenak setelah seharian beraktivitas.",
+      "Sore! Menjelang senja nih, santai dulu."
+    ]
+  },
+  {
+    "input": "malam",
+    "response": [
+      "Selamat malam! Jangan tidur larut malam ya.",
+      "Malam! Kalau tugas udah selesai, mending langsung tidur."
+    ]
+  },
+  {
+    "input": "coding error",
+    "response": [
+      "Coba cek titik koma (;), kurung kurawal, atau typo di variabelnya.",
+      "Tenang, tarik napas dulu. Baca baris error di terminal pelan-pelan.",
+      "Bug itu fitur yang belum terdokumentasi dengan baik, santai aja!"
+    ]
+  },
+  {
+    "input": "kodingan pusing",
+    "response": [
+      "Coba istirahat 15 menit, jalan kaki sebentar atau cuci muka biar fresh.",
+      "Biasanya solusinya ketemu pas kita lagi nggak mikirin kodingannya. Rehat dulu yuk!"
+    ]
+  },
+  {
+    "input": "deadline mepet",
+    "response": [
+      "The power of kepepet! Fokus ke fitur intinya dulu, poles sisanya belakangan.",
+      "Matikan notifikasi sosmed, pasang timer Pomodoro, gas kerjain sekarang!"
+    ]
+  },
+  {
+    "input": "info praktikum",
+    "response": [
+      "Pastikan modul praktikum sudah dibaca dan laporan pendahuluan aman ya!",
+      "Jangan lupa cek format pengumpulan tugas praktikum biar nilai nggak kepotong."
+    ]
+  },
+  {
+    "input": "lapar makan apa",
+    "response": [
+      "Rekomendasi hari ini: Nasi goreng, ayam geprek, atau mie instan pake telur!",
+      "Coba cari warteg atau penyetan terdekat, menu aman dan ramah kantong.",
+      "Tergantung tanggal tua apa muda nih. Kalau muda, pesan delivery aja!"
+    ]
+  },
+  {
+    "input": "ngantuk",
+    "response": [
+      "Seduh kopi atau cuci muka pakai air dingin biar melek lagi.",
+      "Kalau udah nggak kuat, tidur sebentar 20 menit (power nap) sangat membantu!"
+    ]
+  },
+  {
+    "input": "bosan",
+    "response": [
+      "Coba dengerin playlist lagu favorit atau jalan-jalan cari angin.",
+      "Gimana kalau main game sebentar atau nonton video seru?"
+    ]
+  },
+  {
+    "input": "semangat dong",
+    "response": [
+      "Pasti bisa! Usaha nggak akan mengkhianati hasil, tetap konsisten ya!",
+      "Kamu udah melangkah sejauh ini, jangan nyerah di tengah jalan!"
+    ]
+  },
+  {
+    "input": "flutter vs react native",
+    "response": [
+      "Flutter unggul di performa canvas dan konsistensi UI, sedangkan React Native punya ekosistem JavaScript yang luas. Dua-duanya mantap!",
+      "Tergantung kebutuhan tim: pilih Flutter kalau suka Dart dan UI fleksibel, pilih React Native kalau tim kamu kuat di JS."
+    ]
+  },
+  {
+    "input": "kenapa php",
+    "response": [
+      "PHP itu legendaris, mudah di-deploy, dan masih menjalankan mayoritas web di dunia!",
+      "Simpel, cepat dibuat API lokal, dan cocok banget buat belajar integrasi client-server."
+    ]
+  },
+  {
+    "input": "tebak tebakan",
+    "response": [
+      "Pintu apa yang didorong sepuluh orang pun nggak kebuka? Pintu yang ada tulisannya 'TARIK'.",
+      "Kutu apa yang paling bikin takut? KUTUk-an orang tua!",
+      "Kenapa keyboard spasi paling panjang? Biar jempol kita nggak rebutan tempat."
+    ]
+  },
+  {
+    "input": "siapa yang paling ganteng",
+    "response": [
+      "Tentu saja ferdi",
+      "Kaca di kamarmu pasti tahu kalo ferdi ganteng"
+    ]
+  },
+  {
+    "input": "oke",
+    "response": [
+      "Siap!",
+      "Oke mantap.",
+      "Sip, kalau ada yang perlu ditanyakan lagi langsung ketik aja ya."
+    ]
+  },
+  {
+    "input": "wkwk",
+    "response": [
+      "Ketawa terus nih, lagi bahagia ya?",
+      "Asik, senang melihatmu ceria!",
+      "Wkwkwk ada-ada aja ya."
+    ]
+  }
 ]
