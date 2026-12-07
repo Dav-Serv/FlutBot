@@ -1,16 +1,28 @@
 import 'package:flutter/material.dart';
 
+import 'config/app_config.dart';
+import 'config/dependency_injector.dart';
+import 'screens/chat_screen.dart';
+
 void main() {
-  runApp(const MainApp());
+  WidgetsFlutterBinding.ensureInitialized();
+  DependencyInjector.init();
+  runApp(const FlutBotApp());
 }
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
+class FlutBotApp extends StatelessWidget {
+  const FlutBotApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(body: Center(child: Text('Hello Dunia!'))),
+    return MaterialApp(
+      title: AppConfig.appName,
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(seedColor: AppColors.purple),
+      ),
+      home: const ChatScreen(),
     );
   }
 }
