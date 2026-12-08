@@ -10,7 +10,7 @@ class MessageBubble extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isUser = message.isUser;
-    final maxW = (MediaQuery.of(context).size.width * 0.68).clamp(0.0, 330.0);
+    final maxW = (MediaQuery.of(context).size.width * 0.75).clamp(0.0, 560.0);
 
     return Padding(
       padding: const EdgeInsets.only(bottom: 14),

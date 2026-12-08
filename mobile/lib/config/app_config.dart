@@ -22,8 +22,6 @@ class AppConfig {
 class AppColors {
   AppColors._();
 
-  static const Color bg = Color(0xFF1B1B1F);
-  static const Color dot = Color(0xFF2C2C32);
   static const Color card = Color(0xFFF5FFE9);
   static const Color surface = Color(0xFFEAF4DF);
   static const Color purple = Color(0xFF6A1FEA);

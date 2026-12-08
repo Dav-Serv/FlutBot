@@ -23,7 +23,7 @@ class ChatHeader extends StatelessWidget {
           ),
           const SizedBox(width: 10),
           const Text(
-            'Chatbot',
+            'Flutbot',
             style: TextStyle(
               fontSize: 17,
               fontWeight: FontWeight.w800,
