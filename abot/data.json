@@ -34,9 +34,9 @@
     {
         "input": "siapa namamu",
         "response": [
-            "Tak punya nama. Hanya robot.",
-            "Aku robot yang tak punya nama.",
-            "Tidak punya."
+            "Halo namaku Flutbot.",
+            "Aku robot yang bernama Flutbot.",
+            "Salam kenal, namaku Flutbot."
         ]
     },
     {
@@ -432,6 +432,13 @@
       "Ketawa terus nih, lagi bahagia ya?",
       "Asik, senang melihatmu ceria!",
       "Wkwkwk ada-ada aja ya."
+    ]
+  },
+  {
+    "input": "siapa yang buat kamu",
+    "response": [
+      "halo, namaku Flutbot dibuat oleh davserv bersama teman-temannya?",
+      "Aku dibuat oleh davserv bersama teman-temannya untuk tugas responsi Pemrograman Mobile!"
     ]
   }
 ]
